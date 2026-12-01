@@ -1,4 +1,4 @@
-package Collections;
+package CollectionsFrameworks;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -29,6 +29,11 @@ public class IteratorDEmo {
 	        while (itr2.hasPrevious()) {
 	            System.out.println(itr2.previous());
 	        }
+	        System.out.println("using descendingiterator");
+			/*Iterator ditr=al.descendingIterator();
+		 	while(ditr.hasNext()) {
+		 		System.out.println(ditr.next());
+		 	}*/ //descendingiterator will not work in array list!!
 
 	}
 

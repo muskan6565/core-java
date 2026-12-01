@@ -1,4 +1,4 @@
-package Collections;
+package CollectionsFrameworks;
 
 import java.util.Iterator;
 //import java.util.ArrayList;
@@ -38,6 +38,11 @@ public class SimpleLinkedList {
 			System.out.println(litr.previous());
 
 		}
+		System.out.println("using descendingiterator");
+		Iterator ditr=ll.descendingIterator();
+	 	while(ditr.hasNext()) {
+	 		System.out.println(ditr.next());
+	 	}
 
 
 
